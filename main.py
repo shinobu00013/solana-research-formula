@@ -9,7 +9,10 @@ steps, named sources/models/tools, the daily loop in order, alert design,
 and real-world failure handling. The text below is built to answer all
 five inside the 600-character gate, with one angle of its own: a two-mode
 day. A quiet day lowers the alert bar; a violent day (SOL moving 8% in an
-hour) demands a third confirmation. Nothing here is random, timed, or
+hour) demands a third confirmation. The bar moves with the day because a
+flat market buries weak signals, while a fast market punishes acting on a
+single noisy confirmation — so the formula tightens exactly when false
+positives cost the most. Nothing here is random, timed, or
 read from the network, so two runs produce the same bytes.
 
 Run: python3 main.py   (writes /output/entry.txt, 589 characters)
